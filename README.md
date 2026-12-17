@@ -73,14 +73,16 @@ Example data can be downloaded [here](https://bis.zju.edu.cn/BrainCis/download.h
 
 
 
-###### (2) Train (mode1， runtime:8h)
+###### (2) Train (mode1)
 
 ```shell
+#runtime:8h
 sbatch 1_run_model_train.sh
 ```
 
-###### (2) Finetune (mode2,runtime:5h)
+###### (2) Finetune (mode2)
 ```shell
+#runtime:5h
 sbatch 1_run_model_finetune.sh
 ```
 
@@ -114,7 +116,7 @@ Example data can be downloaded [here](https://bis.zju.edu.cn/BrainCis/download.h
 
 
 
-###### (3) Regression (runtime for 12 cell types: 5min)
+###### (3) Regression
 
 [2_ridge.ipynb](https://github.com/YutingFu27/MetaBrain-framework/blob/main/Model/MetaBrain-Expression/example/2_ridge.ipynb)   
 
