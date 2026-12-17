@@ -124,13 +124,14 @@ Example data can be downloaded [here](https://bis.zju.edu.cn/BrainCis/download.h
 ###### MetaBrain Regulatory Score
 
 ```shell
+#Calculate the MBRS score for each variant–cell type pair, with one row per pair.
 sbatch MBRS.sh
-#generate MBRS score for each variant and each cell type
 ```
 
 ###### MetaBrain Expression Score
 
 ```shell
+#Calculate the MBES score for each variant–cell type pair, with one row per pair.
 sbatch MBES.sh
 #generate MBES score for each variant and each cell type
 ```
