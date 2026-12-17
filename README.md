@@ -73,13 +73,13 @@ Example data can be downloaded [here](https://bis.zju.edu.cn/BrainCis/download.h
 
 
 
-###### (2) Train (mode1， runtime=8h)
+###### (2) Train (mode1， runtime:8h)
 
 ```shell
 sbatch 1_run_model_train.sh
 ```
 
-###### (2) Finetune (mode2,runtime=5h)
+###### (2) Finetune (mode2,runtime:5h)
 ```shell
 sbatch 1_run_model_finetune.sh
 ```
@@ -133,5 +133,4 @@ sbatch MBRS.sh
 ```shell
 #Calculate the MBES score for each variant–cell type pair, with one row per pair.
 sbatch MBES.sh
-#generate MBES score for each variant and each cell type
 ```
